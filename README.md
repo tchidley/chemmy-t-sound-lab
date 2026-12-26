@@ -2,6 +2,8 @@
 
 # Chemmy T Sound Lab 
 
+## https://tchidley.github.io/chemmy-t-sound-lab/
+
 An interactive sound lab where you can create songs and try out different digital sound effects.
 This browser-based audio and sound experiment was built with HTML, CSS, and JavaScript. 
 A project built with Google Antigravity.
